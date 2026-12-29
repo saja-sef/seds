@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+wandb/
+logs/
+.env
+.gradio/
+*.pyc
+.DS_Store

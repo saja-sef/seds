@@ -59,5 +59,4 @@ registry link, and an inference run with inputs, probability, latency, drift and
 - The dataset has no country column in the schedule; the country filter keeps sports where that country has athletes.
 - The map uses Plotly's `scatter_map`, the replacement for `scatter_mapbox`.
 
-## Hugging Face Spaces
-Upload all files including `data/` and `model.joblib`. Add `WANDB_API_KEY` under the Space's secrets.
+
